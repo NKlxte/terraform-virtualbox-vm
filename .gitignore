@@ -1,0 +1,9 @@
+# Fichiers Vagrant temporaires
+.vagrant/
+*.box
+
+# Fichiers Terraform temporaires
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
